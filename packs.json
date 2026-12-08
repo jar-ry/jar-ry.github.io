@@ -5,14 +5,110 @@
     "summary": "Find out why a brand is slipping, catch demand that never sold, and walk into the supplier meeting with asks sized from evidence, written the way your head of department negotiates.",
     "persona": "Category Manager",
     "function": "Merchandising",
-    "features": ["Cortex Agents", "Cortex Analyst", "Semantic Views", "Cortex AI_COMPLETE", "Git integration"],
+    "features": [
+      "Cortex Agents",
+      "Cortex Analyst",
+      "Semantic Views",
+      "Cortex AI_COMPLETE",
+      "Git integration"
+    ],
     "images": [
-      { "src": "assets/packs/supplier-negotiation-prep-1.png", "alt": "The Brand Investigator traces a demand spike to four planner overrides, with every figure checked" },
-      { "src": "assets/packs/supplier-negotiation-prep-2.png", "alt": "A balanced negotiation brief: opening, target and walk-away for each ask, sized by the negotiation rules" }
+      {
+        "src": "assets/packs/supplier-negotiation-prep-1.png",
+        "alt": "The Brand Investigator traces a demand spike to four planner overrides, with every figure checked"
+      },
+      {
+        "src": "assets/packs/supplier-negotiation-prep-2.png",
+        "alt": "A balanced negotiation brief: opening, target and walk-away for each ask, sized by the negotiation rules"
+      }
     ],
     "pagesUrl": "https://jar-ry.github.io/sfguide-supplier-negotiation-prep/",
     "demoUrl": "https://jar-ry.github.io/sfguide-supplier-negotiation-prep/try/",
     "repoUrl": "https://github.com/jar-ry/sfguide-supplier-negotiation-prep",
+    "updated": "2026-12"
+  },
+  {
+    "id": "stockout-recovery",
+    "title": "Supply Chain: Stockout Recovery & Supplier DIFOT",
+    "summary": "See where stock is running out and why, cost every way back to cover, approve one, and find out whether a supplier's delivery misses are really theirs.",
+    "persona": "Supply Chain Planner",
+    "function": "Supply Chain",
+    "features": [
+      "Cortex Agents",
+      "Stored procedures",
+      "Git integration"
+    ],
+    "images": [
+      {
+        "src": "assets/packs/stockout-recovery-1.png",
+        "alt": "A recovery plan for Rascal + Friends in NSW: 12 of 17 stores out, with a transfer, a PO and both costed against doing nothing"
+      },
+      {
+        "src": "assets/packs/stockout-recovery-2.png",
+        "alt": "The DIFOT Investigator attributes each supplier's misses: Kimberly-Clark's are mostly Baby Mart's own over-ordering"
+      }
+    ],
+    "pagesUrl": "https://jar-ry.github.io/sfguide-stockout-recovery/",
+    "demoUrl": "https://jar-ry.github.io/sfguide-stockout-recovery/try/",
+    "repoUrl": "https://github.com/jar-ry/sfguide-stockout-recovery",
+    "updated": "2026-12"
+  },
+  {
+    "id": "campaign-lift",
+    "title": "Campaign & CRM: Ideas to Measured Lift",
+    "summary": "Find out why a live campaign is backfiring, build the next one from real customers with the guardrails checked, and measure every campaign against a holdout so it only claims the sales it caused.",
+    "persona": "Campaign Manager",
+    "function": "Marketing & CRM",
+    "features": [
+      "Cortex Agents",
+      "Cortex Analyst",
+      "Cortex Search",
+      "Semantic Views",
+      "AI_SENTIMENT",
+      "Git integration"
+    ],
+    "images": [
+      {
+        "src": "assets/packs/campaign-lift-1.png",
+        "alt": "The Campaign Investigator finds a loyalty campaign sending members to stores that are out of the product it promotes"
+      },
+      {
+        "src": "assets/packs/campaign-lift-2.png",
+        "alt": "The Campaign Builder's proposal: an audience sized from real customers, guardrails and the expected incremental lift"
+      }
+    ],
+    "pagesUrl": "https://jar-ry.github.io/sfguide-campaign-lift/",
+    "demoUrl": "https://jar-ry.github.io/sfguide-campaign-lift/try/",
+    "repoUrl": "https://github.com/jar-ry/sfguide-campaign-lift",
+    "updated": "2026-12"
+  },
+  {
+    "id": "customer-sentiment-health",
+    "title": "Customer Sentiment Health: NPS Root Cause",
+    "summary": "See where customer sentiment is breaking, explain why with the operational data behind it, and find the stores likely to break next.",
+    "persona": "NPS Analyst",
+    "function": "Customer Experience",
+    "features": [
+      "Cortex Agents",
+      "Cortex Analyst",
+      "Cortex Search",
+      "Snowflake ML",
+      "AI_SENTIMENT",
+      "Git integration"
+    ],
+    "images": [
+      {
+        "src": "assets/packs/customer-sentiment-health-1.png",
+        "alt": "The NPS Investigator splits the NSW fall exactly and tests each operational cause, with every figure checked"
+      },
+      {
+        "src": "assets/packs/customer-sentiment-health-2.png",
+        "alt": "Risk radar: a Snowflake ML model scores each store's risk of a sentiment break for the next six weeks"
+      }
+    ],
+    "pagesUrl": "https://jar-ry.github.io/sfguide-customer-sentiment-health/",
+    "demoUrl": "https://jar-ry.github.io/sfguide-customer-sentiment-health/try/",
+    "repoUrl": "https://github.com/jar-ry/sfguide-customer-sentiment-health",
     "updated": "2026-12"
   }
 ]

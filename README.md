@@ -5,6 +5,9 @@ The catalog at **https://jar-ry.github.io/**: illustrative retail apps on Snowfl
 | Pack | Role | Try it | Repository |
 |---|---|---|---|
 | Category Performance & Supplier Negotiation | Category Manager | [Hosted example](https://jar-ry.github.io/sfguide-supplier-negotiation-prep/try/) | [sfguide-supplier-negotiation-prep](https://github.com/jar-ry/sfguide-supplier-negotiation-prep) |
+| Supply Chain: Stockout Recovery & Supplier DIFOT | Supply Chain Planner | [Hosted example](https://jar-ry.github.io/sfguide-stockout-recovery/try/) | [sfguide-stockout-recovery](https://github.com/jar-ry/sfguide-stockout-recovery) |
+| Campaign & CRM: Ideas to Measured Lift | Campaign Manager | [Hosted example](https://jar-ry.github.io/sfguide-campaign-lift/try/) | [sfguide-campaign-lift](https://github.com/jar-ry/sfguide-campaign-lift) |
+| Customer Sentiment Health: NPS Root Cause | NPS Analyst | [Hosted example](https://jar-ry.github.io/sfguide-customer-sentiment-health/try/) | [sfguide-customer-sentiment-health](https://github.com/jar-ry/sfguide-customer-sentiment-health) |
 
 ## Adding a pack
 
