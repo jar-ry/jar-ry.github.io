@@ -1,0 +1,18 @@
+[
+  {
+    "id": "supplier-negotiation-prep",
+    "title": "Category Performance & Supplier Negotiation",
+    "summary": "Find out why a brand is slipping, catch demand that never sold, and walk into the supplier meeting with asks sized from evidence, written the way your head of department negotiates.",
+    "persona": "Category Manager",
+    "function": "Merchandising",
+    "features": ["Cortex Agents", "Cortex Analyst", "Semantic Views", "Cortex AI_COMPLETE", "Git integration"],
+    "images": [
+      { "src": "assets/packs/supplier-negotiation-prep-1.png", "alt": "The Brand Investigator traces a demand spike to four planner overrides, with every figure checked" },
+      { "src": "assets/packs/supplier-negotiation-prep-2.png", "alt": "A balanced negotiation brief: opening, target and walk-away for each ask, sized by the negotiation rules" }
+    ],
+    "pagesUrl": "https://jar-ry.github.io/sfguide-supplier-negotiation-prep/",
+    "demoUrl": "https://jar-ry.github.io/sfguide-supplier-negotiation-prep/try/",
+    "repoUrl": "https://github.com/jar-ry/sfguide-supplier-negotiation-prep",
+    "updated": "2026-12"
+  }
+]
