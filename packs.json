@@ -110,5 +110,61 @@
     "demoUrl": "https://jar-ry.github.io/sfguide-customer-sentiment-health/try/",
     "repoUrl": "https://github.com/jar-ry/sfguide-customer-sentiment-health",
     "updated": "2026-12"
+  },
+  {
+    "id": "merch-plan-scenarios",
+    "title": "Merchandise Planning: Budget Gaps to Costed Scenarios",
+    "summary": "Find out whether a department is really behind or the budget was wrong, then cost a range cut, a price move or more options in a sandbox and approve one as a versioned forecast.",
+    "persona": "Merchandise Planner",
+    "function": "Merchandise Planning",
+    "features": [
+      "Cortex Agents",
+      "Cortex Analyst",
+      "Cortex Search",
+      "Semantic Views",
+      "Stored procedures",
+      "Git integration"
+    ],
+    "images": [
+      {
+        "src": "assets/packs/merch-plan-scenarios-1.png",
+        "alt": "The Plan Investigator tests every candidate cause and finds Prams & Strollers' budget was set above demand"
+      },
+      {
+        "src": "assets/packs/merch-plan-scenarios-2.png",
+        "alt": "The sandbox comparing a Travel System range cut and two ways to find A$15K of GP for Single Stroller"
+      }
+    ],
+    "pagesUrl": "https://jar-ry.github.io/sfguide-merch-plan-scenarios/",
+    "demoUrl": "https://jar-ry.github.io/sfguide-merch-plan-scenarios/try/",
+    "repoUrl": "https://github.com/jar-ry/sfguide-merch-plan-scenarios",
+    "updated": "2026-12"
+  },
+  {
+    "id": "plan-sign-off",
+    "title": "Head of Planning: Reconcile, Stress-Test and Sign Off the Plan",
+    "summary": "Tie the store plan, the product plan and the weekly plan together, find out where the plan is soft and why, try a fix in a sandbox, and prove every change to the locked plan has an owner.",
+    "persona": "Head of Planning",
+    "function": "Merchandise Planning",
+    "features": [
+      "Cortex Agents",
+      "Cortex AI_COMPLETE",
+      "Stored procedures",
+      "Git integration"
+    ],
+    "images": [
+      {
+        "src": "assets/packs/plan-sign-off-1.png",
+        "alt": "The Planning Investigator shows QLD plans weaker mostly because of which stores it has"
+      },
+      {
+        "src": "assets/packs/plan-sign-off-2.png",
+        "alt": "Approve and lock: the approved baseline, eight edits since, and the one that failed the rules"
+      }
+    ],
+    "pagesUrl": "https://jar-ry.github.io/sfguide-plan-sign-off/",
+    "demoUrl": "https://jar-ry.github.io/sfguide-plan-sign-off/try/",
+    "repoUrl": "https://github.com/jar-ry/sfguide-plan-sign-off",
+    "updated": "2026-12"
   }
 ]
