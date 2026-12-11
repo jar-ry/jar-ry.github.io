@@ -166,5 +166,33 @@
     "demoUrl": "https://jar-ry.github.io/sfguide-plan-sign-off/try/",
     "repoUrl": "https://github.com/jar-ry/sfguide-plan-sign-off",
     "updated": "2026-12"
+  },
+  {
+    "id": "category-agent-context",
+    "title": "Category Manager Agent (Agent Context)",
+    "summary": "Ask a category manager's agent the same question with no context, with a Business Ontology, and with Cortex Sense too, and see what each layer changes, checked against the right answer.",
+    "persona": "Category Manager",
+    "function": "Merchandising",
+    "features": [
+      "Cortex Agents",
+      "Business Ontology",
+      "Cortex Sense",
+      "Semantic Views",
+      "Git integration"
+    ],
+    "images": [
+      {
+        "src": "assets/packs/category-agent-context-1.png",
+        "alt": "Three agents answer the Huggies DIFOT question; only the one with Cortex Sense gets 5,222 orders, not 8,822"
+      },
+      {
+        "src": "assets/packs/category-agent-context-2.png",
+        "alt": "The context explorer's Business Ontology tab: 29 governed nodes with formulas, policies and bindings"
+      }
+    ],
+    "pagesUrl": "https://jar-ry.github.io/sfguide-category-agent-context/",
+    "demoUrl": "https://jar-ry.github.io/sfguide-category-agent-context/try/",
+    "repoUrl": "https://github.com/jar-ry/sfguide-category-agent-context",
+    "updated": "2026-12"
   }
 ]
